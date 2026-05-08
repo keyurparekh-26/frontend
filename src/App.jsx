@@ -13,10 +13,14 @@ import MyAccount from "./pages/MyAccount";
 import Contact from "./pages/Contact";
 
 import ScrollMotionLayout from "./ScrollMotionLayout";
+import ScrollToTop from "./ScrollToTop";
 
 const App = () => {
   return (
     <>
+      {/* SCROLL TOP */}
+      <ScrollToTop />
+
       <Navbar />
 
       <ScrollMotionLayout>
@@ -40,5 +44,3 @@ const App = () => {
 };
 
 export default App;
-
-// update

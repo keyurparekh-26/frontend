@@ -1,5 +1,7 @@
 import Detailing from "../../assets/Detailing.jpg";
 import Detailing2 from "../../assets/Detailing2.jpg";
+import { NavLink } from "react-router-dom";
+
 
 
 
@@ -70,9 +72,10 @@ Professional Car Washing & Detailing           </h2>
             </div>
 
             {/* BUTTON */}
-            <button className="bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-lg font-semibold transition">
+            <NavLink to="/about"
+           className="bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-lg font-semibold transition">
               Read More
-            </button>
+            </NavLink>
           </div>
 
         </div>
